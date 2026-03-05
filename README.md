@@ -1,5 +1,4 @@
 # Snippy UPI QR
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/Meouie/Snippy-UPI)
 
 Snippy UPI QR is a simple and fast web application that lets you generate UPI QR codes for businesses in seconds.
 
